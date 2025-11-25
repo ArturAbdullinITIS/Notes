@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Notes</string>
+    <string name="create_note">Create Note</string>
+    <string name="back">Back</string>
+    <string name="title">Title</string>
+    <string name="save_note">Save Note</string>
+    <string name="edit_note">Edit Note</string>
+    <string name="delete_note">Delete Note</string>
+    <string name="title_edit">Title</string>
+    <string name="save_note_edit">Save Note</string>
+    <string name="note_something_down_edit">Note something down</string>
+    <string name="all_notes">All Notes</string>
+    <string name="pinned">Pinned</string>
+    <string name="others">Others</string>
+    <string name="add_your_notes">Add your notes!</string>
+    <string name="search">Search…</string>
+    <string name="note_something_down">Note something down</string>
+    <string name="just_now">Just now</string>
+    <string name="h_ago">%1$d h ago</string>
+    <string name="note_something_down_content">Note something down</string>
+</resources>

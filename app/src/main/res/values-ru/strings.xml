@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Notes</string>
+    <string name="create_note">Создать заметку</string>
+    <string name="back">Назад</string>
+    <string name="title">Заголовок</string>
+    <string name="save_note">Сохранить заметку</string>
+    <string name="edit_note">Изменить заметку</string>
+    <string name="delete_note">Удалить заметку</string>
+    <string name="title_edit">Заголовок</string>
+    <string name="save_note_edit">Сохранить заметку</string>
+    <string name="note_something_down_edit">Напишите что-нибудь</string>
+    <string name="all_notes">Все заметки</string>
+    <string name="pinned">Закрепленные</string>
+    <string name="others">Другие</string>
+    <string name="add_your_notes">Добавь свои заметки!</string>
+    <string name="search">Поиск…</string>
+    <string name="note_something_down">Напишите что-нибудь</string>
+    <string name="just_now">Прямо сейчас</string>
+    <string name="h_ago">%1$d час назад</string>
+    <string name="note_something_down_content">Напишите что-нибудь</string>
+</resources>
